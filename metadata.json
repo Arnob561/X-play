@@ -1,0 +1,6 @@
+{
+  "name": "Xplay",
+  "description": "Black-and-charcoal gradient music player with Apple Music & Android player styles, Liquid Glass mode, live synced lyrics, Bangla/Bollywood/English/Punjabi search, YouTube URL streaming, offline downloads, local audio imports, and custom fonts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
